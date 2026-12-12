@@ -1,0 +1,22 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large model weights & training logs (never push to GitHub!)
+models/*.gguf
+models/*.safetensors
+models/*.bin
+wandb/
+outputs/
+checkpoints/
+
+# Generated datasets (regenerated via eval/prepare_data.py)
+data/*.jsonl
+data/*.parquet
+
+# Environment secrets
+.env
