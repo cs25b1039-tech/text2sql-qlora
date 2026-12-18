@@ -1,0 +1,134 @@
+{
+  "metrics": {
+    "total": 200,
+    "syntax_validity_pct": 100.0,
+    "sqlite_executable_pct": 96.0,
+    "execution_match_pct": 89.0,
+    "ast_exact_match_pct": 6.0,
+    "avg_latency_ms": 2357.3,
+    "mode": "3shot",
+    "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct"
+  },
+  "samples": [
+    {
+      "context": "CREATE TABLE table_name_77 (position VARCHAR, year_born__age_ VARCHAR, current_club VARCHAR, height VARCHAR)",
+      "question": "What is the position for the player from the Alba Berlin club who is taller than 1.96 and whose ear born (Age) is july 23, 1985 (age28)?",
+      "ground_truth": "SELECT position FROM table_name_77 WHERE current_club = \"alba berlin\" AND height > 1.96 AND year_born__age_ = \"july 23, 1985 (age28)\"",
+      "prediction": "SELECT position FROM table_name_77 WHERE current_club = 'Alba Berlin' AND height > 1.96 AND year_born__age_ = 'july 23, 1985 (age28)'"
+    },
+    {
+      "context": "CREATE TABLE table_26464364_1 (title VARCHAR, written_by VARCHAR)",
+      "question": "List the titles of episodes written by Anne Cofell Saunders.",
+      "ground_truth": "SELECT title FROM table_26464364_1 WHERE written_by = \"Anne Cofell Saunders\"",
+      "prediction": "SELECT title FROM table_26464364_1 WHERE written_by = 'Anne Cofell Saunders'"
+    },
+    {
+      "context": "CREATE TABLE table_24074130_5 (surface VARCHAR, against VARCHAR)",
+      "question": "What is every surface against Sweden?",
+      "ground_truth": "SELECT surface FROM table_24074130_5 WHERE against = \"Sweden\"",
+      "prediction": "SELECT surface FROM table_24074130_5 WHERE against = 'Sweden'"
+    },
+    {
+      "context": "CREATE TABLE table_name_87 (games INTEGER, goal_ratio VARCHAR, goals VARCHAR)",
+      "question": "What lowest games have a Goal Ratio of 0, and Goals smaller than 0?",
+      "ground_truth": "SELECT MIN(games) FROM table_name_87 WHERE goal_ratio = 0 AND goals < 0",
+      "prediction": "SELECT games FROM table_name_87 WHERE goal_ratio = '0' AND goals < 0 ORDER BY games ASC LIMIT 1"
+    },
+    {
+      "context": "CREATE TABLE table_name_54 (fat32 VARCHAR, ntfs VARCHAR, hpfs VARCHAR, refs VARCHAR)",
+      "question": "Which FAT32 has a no for HPFS, a no for ReFS, and a yes v3.0 fir NTFS?",
+      "ground_truth": "SELECT fat32 FROM table_name_54 WHERE hpfs = \"no\" AND refs = \"no\" AND ntfs = \"yes v3.0\"",
+      "prediction": "SELECT fat32 FROM table_name_54 WHERE ntfs = 'no' AND refs = 'no' AND hpfs = 'yes' AND ntfs = 'v3.0'"
+    },
+    {
+      "context": "CREATE TABLE table_name_93 (organization VARCHAR, finish VARCHAR)",
+      "question": "Which organization has a Finish of 4th?",
+      "ground_truth": "SELECT organization FROM table_name_93 WHERE finish = \"4th\"",
+      "prediction": "SELECT organization FROM table_name_93 WHERE finish = '4th'"
+    },
+    {
+      "context": "CREATE TABLE table_name_17 (name VARCHAR, floors VARCHAR, street_address_in_detroit VARCHAR)",
+      "question": "Which place has 23 floors and a street address in Detroit of 144 west congress street?",
+      "ground_truth": "SELECT name FROM table_name_17 WHERE floors = 23 AND street_address_in_detroit = \"144 west congress street\"",
+      "prediction": "SELECT name FROM table_name_17 WHERE floors = '23' AND street_address_in_detroit = '144 west congress street'"
+    },
+    {
+      "context": "CREATE TABLE table_name_22 (author VARCHAR, company VARCHAR)",
+      "question": "Which author has a company of the Semeio Theatre?",
+      "ground_truth": "SELECT author FROM table_name_22 WHERE company = \"semeio theatre\"",
+      "prediction": "SELECT author FROM table_name_22 WHERE company = 'Semeio Theatre'"
+    },
+    {
+      "context": "CREATE TABLE table_150340_3 (rank INTEGER, country VARCHAR)",
+      "question": "What is the lowest rank for puerto rico?",
+      "ground_truth": "SELECT MIN(rank) FROM table_150340_3 WHERE country = \"Puerto Rico\"",
+      "prediction": "SELECT MIN(rank) FROM table_150340_3 WHERE country = 'Puerto Rico'"
+    },
+    {
+      "context": "CREATE TABLE table_name_81 (played INTEGER, points_1 VARCHAR, position VARCHAR)",
+      "question": "WHAT IS THE SUM PLAYED WITH POINTS 1 OF 53, AND POSITION LARGER THAN 3?",
+      "ground_truth": "SELECT SUM(played) FROM table_name_81 WHERE points_1 = \"53\" AND position > 3",
+      "prediction": "SELECT SUM(played) FROM table_name_81 WHERE points_1 = '53' AND position > 3"
+    },
+    {
+      "context": "CREATE TABLE table_name_69 (away_team VARCHAR, home_team VARCHAR)",
+      "question": "Name the away team for essendon",
+      "ground_truth": "SELECT away_team FROM table_name_69 WHERE home_team = \"essendon\"",
+      "prediction": "SELECT away_team FROM table_name_69 WHERE home_team = 'Essendon'"
+    },
+    {
+      "context": "CREATE TABLE table_name_60 (time VARCHAR, athlete VARCHAR, year VARCHAR, place VARCHAR)",
+      "question": "Which Time has a Year larger than 1985, and a Place smaller than 2, and an Athlete of riochy sekiya?",
+      "ground_truth": "SELECT time FROM table_name_60 WHERE year > 1985 AND place < 2 AND athlete = \"riochy sekiya\"",
+      "prediction": "SELECT time FROM table_name_60 WHERE year > 1985 AND place < 2 AND athlete = 'riochy sekiya'"
+    },
+    {
+      "context": "CREATE TABLE table_name_78 (surface VARCHAR, tournament VARCHAR, score VARCHAR)",
+      "question": "On what surface did a score of 4\u20136 6\u20133 6\u20134 occur at the Tournament of Lahore?",
+      "ground_truth": "SELECT surface FROM table_name_78 WHERE tournament = \"lahore\" AND score = \"4\u20136 6\u20133 6\u20134\"",
+      "prediction": "SELECT surface FROM table_name_78 WHERE tournament = 'Tournament of Lahore' AND score = '4\u20136 6\u20133 6\u20134';"
+    },
+    {
+      "context": "CREATE TABLE table_name_61 (record VARCHAR, opponent VARCHAR)",
+      "question": "What record has @ detroit as the opponent?",
+      "ground_truth": "SELECT record FROM table_name_61 WHERE opponent = \"@ detroit\"",
+      "prediction": "SELECT record FROM table_name_61 WHERE opponent = '@ Detroit'"
+    },
+    {
+      "context": "CREATE TABLE table_name_64 (verb_meaning VARCHAR, class VARCHAR)",
+      "question": "What is the verb meaning for class 4?",
+      "ground_truth": "SELECT verb_meaning FROM table_name_64 WHERE class = \"4\"",
+      "prediction": "SELECT verb_meaning FROM table_name_64 WHERE class = '4'"
+    },
+    {
+      "context": "CREATE TABLE table_name_22 (to_par VARCHAR, player VARCHAR)",
+      "question": "What is Dave Rummells's to par?",
+      "ground_truth": "SELECT to_par FROM table_name_22 WHERE player = \"dave rummells\"",
+      "prediction": "SELECT to_par FROM table_name_22 WHERE player = 'Dave Rummells'"
+    },
+    {
+      "context": "CREATE TABLE table_name_75 (abbr VARCHAR, common_english VARCHAR)",
+      "question": "What is the abbr for zug?",
+      "ground_truth": "SELECT abbr FROM table_name_75 WHERE common_english = \"zug\"",
+      "prediction": "SELECT abbr FROM table_name_75 WHERE common_english = 'zug'"
+    },
+    {
+      "context": "CREATE TABLE table_name_1 (home VARCHAR, leading_scorer VARCHAR)",
+      "question": "What is the home of the team with Carlos Boozer (27) as the leading scorer?",
+      "ground_truth": "SELECT home FROM table_name_1 WHERE leading_scorer = \"carlos boozer (27)\"",
+      "prediction": "SELECT home FROM table_name_1 WHERE leading_scorer = 'Carlos Boozer'"
+    },
+    {
+      "context": "CREATE TABLE table_name_29 (listed VARCHAR, location VARCHAR)",
+      "question": "On what date was the bridge located in McClain listed?",
+      "ground_truth": "SELECT listed FROM table_name_29 WHERE location = \"mcclain\"",
+      "prediction": "SELECT listed FROM table_name_29 WHERE location = 'McClain'"
+    },
+    {
+      "context": "CREATE TABLE table_name_11 (density__hab_km\u00b2_ VARCHAR, city_district VARCHAR)",
+      "question": "What is the density of San Sebasti\u00e1n?",
+      "ground_truth": "SELECT density__hab_km\u00b2_ FROM table_name_11 WHERE city_district = \"san sebasti\u00e1n\"",
+      "prediction": "SELECT density__hab_km\u00b2_ FROM table_name_11 WHERE city_district = 'San Sebasti\u00e1n'"
+    }
+  ]
+}
