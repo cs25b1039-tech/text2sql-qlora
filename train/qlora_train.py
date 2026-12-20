@@ -182,7 +182,7 @@ def main():
         gradient_accumulation_steps=4,  # Effective batch size = 16
         learning_rate=args.lr,
         lr_scheduler_type="cosine",
-        warmup_ratio=0.05,
+        warmup_steps=10,
         fp16=True,
         optim="paged_adamw_8bit",
         gradient_checkpointing=True,
