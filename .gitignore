@@ -17,6 +17,7 @@ checkpoints/
 # Generated datasets (regenerated via eval/prepare_data.py)
 data/*.jsonl
 data/*.parquet
+data/active_dbs/
 
 # Environment secrets
 .env
